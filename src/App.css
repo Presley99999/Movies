@@ -183,3 +183,63 @@
   }
 }
 
+header{
+  background-color: darkcyan;
+  padding-bottom: 1%;
+  display: flex;
+  align-items: center;
+}
+  
+
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+main {
+  min-height: calc(100vh - 140px);
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    margin-left: auto;
+}
+
+footer {
+    background-color: darkcyan;
+    color: darkcyan;
+    text-align: center;
+    padding-bottom: 3%;
+    
+}
+
+.movie-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.movie-card {
+    text-align: center;
+}
+
+.movie-poster {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+}
+
+main{
+  background-color: darkgrey;
+}

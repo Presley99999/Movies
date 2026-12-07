@@ -1,13 +1,14 @@
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import MovieDetails from "./pages/MovieDetails";
+import logo from "./assets/logo.png";
 import "./App.css";
 
 function App() {
   return (
     <div>
       <header>
-        <h1>Movie Reviews</h1>
+        <h6>Movie Reviews</h6> <img src={logo} alt="Logo" className="logo" />
       </header>
 
       <main>
@@ -19,7 +20,7 @@ function App() {
 
 
       <footer>
-        <p>Movie Reviews © 2026</p>
+        <p>Easter egg</p>
       </footer>
     </div>
   );
